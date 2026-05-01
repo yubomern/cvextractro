@@ -1,0 +1,52 @@
+import java.io.IOException;
+import java.nio.file.Path;
+import java.nio.file.Paths;
+import java.util.List;
+
+public class AdvancedFileHandler implements FileOperations {
+
+	@Override
+	public void writeFile(String path, String content) throws IOException {
+		// TODO Auto-generated method stub
+		
+		Path filePath = Paths.get(path)
+		
+	}
+
+	@Override
+	public String readFile(String path) throws IOException {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+	@Override
+	public List<String> readLines(String path) throws IOException {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+	@Override
+	public void appendToFile(String path, String content) throws IOException {
+		// TODO Auto-generated method stub
+		
+	}
+
+	@Override
+	public void copyFile(String source, String dest) throws IOException {
+		// TODO Auto-generated method stub
+		
+	}
+
+	@Override
+	public void deleteFile(String path) throws IOException {
+		// TODO Auto-generated method stub
+		
+	}
+
+	@Override
+	public boolean fileExists(String path) {
+		// TODO Auto-generated method stub
+		return false;
+	}
+
+}
